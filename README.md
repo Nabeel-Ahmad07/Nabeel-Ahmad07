@@ -2,7 +2,7 @@
 
 **`AI Automation Engineer | AI Agents • LLM Apps • Backend Systems | CS Senior @ COMSATS`**
 
-I build AI agents, LLM-powered applications and workflow automation for businesses, backed by solid FastAPI and Django backends. From RAG pipelines and multi-agent systems to production APIs, I like turning AI ideas into software that actually ships.
+I build AI agents, LLM-powered applications and workflow automation for businesses, along with the full-stack systems around them. From RAG pipelines and multi-agent systems to production-ready apps, I like turning AI ideas into software that actually ships.
 
 ---
 
@@ -92,7 +92,7 @@ I build AI agents, LLM-powered applications and workflow automation for business
 - RAG pipeline: repo cloning, overlapping code chunks, local embeddings (bge-small-en-v1.5), in-memory Qdrant index
 - Multi-agent LangGraph workflow: Planner → Retriever → Reasoner → Citation Engine
 
-### Blognitive – Blogging Platform *(past project, no longer live)*
+### Blognitive – Blogging Platform
 **Stack:** Bootstrap, Django, PostgreSQL
 - Was live in production and used by real bloggers and readers before being retired
 - Blog creation with rich-text editing (CKEditor) and Cloudinary image uploads
@@ -122,4 +122,4 @@ I build AI agents, LLM-powered applications and workflow automation for business
 - **Oracle Cloud Infrastructure Certified AI Foundations Associate** – Oracle · *Oct 2025*
 - **MTM 2026 (Generative AI)** – Google Developer Groups on Campus CUI Wah · *Nov 2026*
 - **15 Days of Problem Solving Challenge** – Google Developer Groups on Campus CUI · *Jan 2026*
-- **Python** – HackerRank · *Aug 2025* · [View Certificate](https://www.hackerrank.com/certificates/64e6f3dad641)
+- **Python** – HackerRank · *Aug 2025*
